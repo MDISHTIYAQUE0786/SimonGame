@@ -1,0 +1,86 @@
+body{
+    text-align: center;
+}
+h1{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      font-size: 40px; 
+  font-weight: bold;
+  background: linear-gradient(90deg, #ff416c, #ff4b2b, #1e90ff, #32cd32);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-size: 300% 100%;
+  animation: slide 4s linear infinite;
+    
+}
+@keyframes slide {
+  0%   { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+h2{
+ font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ font-size: 30px;
+  font-weight: bold;
+  background: linear-gradient(270deg, #ff416c, #ff4b2b, #f9d423, #24c6dc, #5433ff, #20bdff, #a8ff78);
+  background-size: 1000% 100%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: rainbow 6s linear infinite;
+}
+
+@keyframes rainbow {
+  0%   { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+ 
+}
+.btn{
+    height: 200px;
+    width: 200px;
+    border: 10px solid black;
+    border-radius: 50px;
+    margin: 2.5rem;
+     cursor: pointer;
+   /* box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px, rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;  */
+    transition: all 0.3s ease;  
+  
+
+}
+.btn:hover{
+     transform: translateY(-3px) scale(1.05);  
+ box-shadow: 0 8px 20px rgba(0,0,0,0.3);  
+  
+    
+}
+btn:active{
+      transform: scale(0.95);  
+      filter: brightness(1.5);
+  box-shadow: 0 0 40px white; 
+}
+.box-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+ 
+}
+.red{
+    background-color:rgb(172, 63, 81);
+   
+}
+.yellow{
+    background-color: rgb(185, 126, 39);
+}
+.purple{
+    background-color: rgb(147, 82, 147);
+}
+.green{
+    background-color: rgb(84, 130, 199);
+}
+
+/* for logic styling */
+.flash{
+background-color: white;
+}
+
+.userFlash{
+    background-color: green;
+}
